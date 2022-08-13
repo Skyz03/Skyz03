@@ -1,4 +1,4 @@
-A<div align="center">
+<div align="center">
 
 <h1> Hi there, I'm Skyz03 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="width: 25%;"> </h1>
 <h3 align="center">A passionate frontend developer from Nepal</h3>
@@ -10,13 +10,13 @@ A<div align="center">
 - University at **UC**，Major in **Software Engineering & Information Systems**💻
 - Inspiring **Front-End Developer** 
    
-- 🔭 I’m currently working on [JavaScript 30](https://github.com/Skyz03/JS--with-CSS-Variables)
+- 🔭 I’m currently working on [Challenges from Frontend Mentor](https://www.frontendmentor.io)
 
 - 🌱 I’m currently learning **JavaSript**
 
-- 👯 I’m looking to collaborate on **JavaScript Projects**
+- 👯 I’m looking to collaborate on **CSS Projects**
 
-- 🤝 I’m looking for help with **JavaScript**
+- 🤝 I’m looking for help with **React**
 
 - 📫 How to reach me **Linkedin & Github**
 
