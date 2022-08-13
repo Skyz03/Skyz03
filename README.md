@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1> Hi there, I'm Skyz03 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="width: 25%;"> </h1>
+<h1> Hi there, I'm Skyz03 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="width: 50%;"> </h1>
 <h3 align="center">A passionate frontend developer from Nepal</h3>
 
 ![visitor badge](https://visitor-badge.glitch.me/badge?page_id=skyz03.visitor-badge) 
@@ -12,7 +12,7 @@
    
 - 🔭 I’m currently working on [Challenges from Frontend Mentor](https://www.frontendmentor.io)
 
-- 🌱 I’m currently learning **JavaSript**
+- 🌱 I’m currently learning **AWS CCP exam**
 
 - 👯 I’m looking to collaborate on **CSS Projects**
 
