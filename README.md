@@ -1,7 +1,7 @@
-<div align="center">aa
+<div align="center">
 
 <h1> Hi there, I'm Skyz03 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="width: 50%;"> </h1>
-<h3 align="center">A passionate frontend developer from Nepal</h3>
+<h3 align="center">A passionate Frontend Developer & Solution Architect from Nepal</h3>
 
 ![visitor badge](https://visitor-badge.glitch.me/badge?page_id=skyz03.visitor-badge) 
 [![Front‑End_Checklist followed](https://img.shields.io/badge/Front‑End_Checklist-followed-brightgreen.svg)](https://github.com/thedaviddias/Front-End-Checklist/)
