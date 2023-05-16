@@ -26,12 +26,15 @@
 <a href="https://www.linkedin.com/in/aakib-z-shah-z-a50b76176/" target="_blank"><img src="icons/linkedin.svg" alt="Skyz03" width="50px" /></a>
 <a href="https://www.frontendmentor.io/profile/Skyz03" target="_blank"><img src="icons/frontend-mentor.jpg" alt="Skyz03" width="50px" /></a>
     
-## ⚡ Course Taken
+## ⚡ Course Taken & Earned
   
 <p>
-<img width="33%" src="https://user-images.githubusercontent.com/42742924/123113904-a1b5e980-d45e-11eb-993a-b524955aa8f7.png" />
-<img width="33%" src="https://user-images.githubusercontent.com/42742924/123534021-9baf5980-d739-11eb-97fa-cb8db409a5d5.png" />
-<img width="33%" src="https://user-images.githubusercontent.com/42742924/131491648-0bb7e709-4d7e-4f4d-a8c0-e83920f0225c.png" />
+<img width="49%" src="https://github.com/Skyz03/Skyz03/assets/42742924/adfc346c-43bb-4a4c-9e3b-fcd9fb669cce" />
+<img width="49%" src="https://user-images.githubusercontent.com/42742924/123113904-a1b5e980-d45e-11eb-993a-b524955aa8f7.png" />   
+</p>
+<p>
+<img width="49%" src="https://user-images.githubusercontent.com/42742924/123534021-9baf5980-d739-11eb-97fa-cb8db409a5d5.png" />
+<img width="49%" src="https://user-images.githubusercontent.com/42742924/131491648-0bb7e709-4d7e-4f4d-a8c0-e83920f0225c.png" />
 </p>  
  
 <p>
