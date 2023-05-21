@@ -29,8 +29,7 @@
 ## ⚡ Course Taken & Earned
   
 <p>
-<img width="49%" src="https://github.com/Skyz03/Skyz03/assets/42742924/adfc346c-43bb-4a4c-9e3b-fcd9fb669cce" />
-<img width="49%" src="https://user-images.githubusercontent.com/42742924/123113904-a1b5e980-d45e-11eb-993a-b524955aa8f7.png" />   
+<img width="80%" src="https://user-images.githubusercontent.com/42742924/123113904-a1b5e980-d45e-11eb-993a-b524955aa8f7.png" />   
 </p>
 <p>
 <img width="49%" src="https://user-images.githubusercontent.com/42742924/123534021-9baf5980-d739-11eb-97fa-cb8db409a5d5.png" />
