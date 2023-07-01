@@ -58,7 +58,7 @@
    
 <p> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=skyz03" alt="skyz03" /></a> </p>
 
-<img width="30%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skyz03&theme=tokyonight" />   
+<img width="30%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skyz03&layout=donut-vertical&theme=tokyonight" />  
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=skyz03&show_icons=true&theme=tokyonight" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=Skyz03&theme=tokyonight&date_format=M%20j%5B%2C%20Y%5D" />  
