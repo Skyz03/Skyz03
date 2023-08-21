@@ -11,11 +11,11 @@
    
 - 🔭 I’m currently working on [Challenges from Frontend Mentor](https://www.frontendmentor.io)
 
-- 🌱 I’m currently learning **AWS SAA-03 exam**
+- 🌱 I’m currently learning **Gatsby & Nextjs**
 
-- 👯 I’m looking to collaborate on **CSS Projects**
+- 👯 I’m looking to collaborate on **AWS Project**
 
-- 🤝 I’m looking for help with **React**
+- 🤝 I’m looking for help with **Developing projects to Next Level**
 
 - 📫 How to reach me **Linkedin & Github**
 
