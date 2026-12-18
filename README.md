@@ -22,9 +22,9 @@ Ex-Solutions Engineer at **Telerivet** · AWS Certified Solutions Architect · �
 | Project | What it does | Engineering highlights | Stack |
 |---|---|---|---|
 | [**Duco Stock Flow**](https://github.com/Skyz03/Duco-Stock-Flow) · [Live](https://duco-stock-flow.vercel.app) | Inventory & stock management running two companies (Duco Cups, Packmandu). | Relational data model for purchases → production → sales; live net-stock dashboards; paginated, filterable tables. | Next.js · Supabase (Postgres) · Tailwind |
-| [**Merchant Onboarding Portal**](https://github.com/Skyz03/Angluar-Merchat-Portal) | Portal where Sales submit applications, Reviewers record risk decisions and Admins assign work. | Role-based access control, auto-saved drafts, masked banking fields with audited reveal. | Angular · TypeScript |
+| [**Merchant Onboarding Portal**](https://github.com/Skyz03/Merchant-Onboarding-Portal) | Portal where Sales submit applications, Reviewers record risk decisions and Admins assign work. | Role-based access control, auto-saved drafts, masked banking fields with audited reveal. | Angular · TypeScript |
 | [**Next-Vital**](https://github.com/Skyz03/Next-Vital) · [Live](https://next-vital-qqlu.vercel.app) | PageSpeed Insights for Next.js devs: paste a URL, get framework-specific fixes. | Parses Lighthouse data and maps it to `next/image`, `next/font`, App Router and ISR recommendations. | Next.js · TypeScript |
-| [**Invoice Extractor**](https://github.com/Skyz03/Python-Invoice-Extractor) | Turns invoice documents into structured JSON. | LLM (Gemini) extraction pipeline with a structured output schema. | Python · Gemini API |
+| [**Invoice Extractor**](https://github.com/Skyz03/Python-Invoice-Extractor) | Reads invoice images and returns validated, structured JSON. | Gemini vision with JSON-schema output, Pydantic validation including arithmetic checks, FastAPI web UI and CLI. | Python · FastAPI · Gemini API |
 | [**MindfulPlan**](https://github.com/Skyz03/Next-MindfulPlan-Planner) · [Live](https://architect-stuido.vercel.app/) | Data-driven planner with plan and focus modes. | App Router architecture, server components, typed data layer. | Next.js 15 · TypeScript |
 
 ## Tech stack
